@@ -1,4 +1,10 @@
 public class miniCalculadoraEjemplo {
+    /**
+     * Calcula la raíz cuadrada de un número dado.
+     *
+     * @param numero El número del cual se desea obtener la raíz cuadrada.
+     * @return La raíz cuadrada del número introducido.
+     */
     public double raizCuadrada(double numero) {
         return Math.sqrt(numero);
     }
